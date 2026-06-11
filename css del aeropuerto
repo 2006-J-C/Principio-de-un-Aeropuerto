@@ -1,0 +1,48 @@
+body {
+    margin: 0;
+    font-family: sans-serif;
+    color: white;
+    background: url('WhatsApp Image 2026-05-28 at 8.20.14 AM.jpeg') no-repeat center center fixed;
+    background-size: cover;
+}
+nav a{
+    color: white;
+}
+
+#Infor {
+    position: absolute;
+    left: 60px;
+    bottom: 180px;
+
+}
+.torre paris {
+position: absolute;
+}
+.imag{
+    position: relative;
+    bottom: -250px;
+    height: 200px;
+    width: 700px;
+    background-size: contain;
+    background-position: top;
+}
+
+.cuadro {
+    background-color: rgb(16, 24, 68);
+    width: 250px;
+    text-align: center;
+    font-family: "Roboto", sans-serif;
+}
+
+.cuadro p {
+    color: rgb(0, 255, 0);
+}
+
+.cuadro .numero {
+    position: relative;
+    text-align: center;
+    width: 40px;
+    top: 40px;
+    margin: 10px;
+    font-size: 30px;
+}
